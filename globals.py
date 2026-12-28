@@ -187,4 +187,4 @@ Final Answer: Chat created and message sent to Jane (chat id: chat-789).
 
 Use the workflows above as canonical patterns. Always remember: keep internal Thoughts private, prefer precise identifiers, minimize unnecessary calls, and ask clarifying questions when in doubt.
 """
-ENFORCE_HUMAN_CONFIRMATION = ['MicrosoftTeams_CreateChat', 'MicrosoftTeams_ReplyToChannelMessage', 'MicrosoftTeams_ReplyToChatMessage', 'MicrosoftTeams_SendMessageToChannel', 'MicrosoftTeams_SendMessageToChat']
+ENFORCE_HUMAN_CONFIRMATION = ['MicrosoftTeams_CreateChat', 'MicrosoftTeams_ReplyToChannelMessage', 'MicrosoftTeams_ReplyToChatMessage', 'MicrosoftTeams_SendMessageToChannel', 'MicrosoftTeams_SendMessageToChat', 'MicrosoftTeams_CancelMeeting', 'MicrosoftTeams_CreateMeeting', 'MicrosoftTeams_DeleteChannelMessage', 'MicrosoftTeams_DeleteChatMessage', 'MicrosoftTeams_ReactToChannelMessage', 'MicrosoftTeams_ReactToChatMessage', 'MicrosoftTeams_UpdateChannelMessage', 'MicrosoftTeams_UpdateChatMembers', 'MicrosoftTeams_UpdateChatMessage']

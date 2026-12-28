@@ -187,6 +187,15 @@ The following tools require human confirmation before execution:
 - `MicrosoftTeams_ReplyToChatMessage`
 - `MicrosoftTeams_SendMessageToChannel`
 - `MicrosoftTeams_SendMessageToChat`
+- `MicrosoftTeams_CancelMeeting`
+- `MicrosoftTeams_CreateMeeting`
+- `MicrosoftTeams_DeleteChannelMessage`
+- `MicrosoftTeams_DeleteChatMessage`
+- `MicrosoftTeams_ReactToChannelMessage`
+- `MicrosoftTeams_ReactToChatMessage`
+- `MicrosoftTeams_UpdateChannelMessage`
+- `MicrosoftTeams_UpdateChatMembers`
+- `MicrosoftTeams_UpdateChatMessage`
 
 
 ## Getting Started
